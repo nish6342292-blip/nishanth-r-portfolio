@@ -1,0 +1,45 @@
+{
+  "name": "Nishanth R",
+  "eyebrow": "DEVELOPER · AI · ENGINEERING",
+  "heading": "Engineering ideas into intelligent digital solutions.",
+  "intro": "I’m Nishanth, a developer with a mechatronics engineering background, combining web technologies, AI and practical engineering to solve real-world problems.",
+  "about": "I study Mechanical and Mechatronics Engineering (Additive Manufacturing) at SNS College of Engineering, Coimbatore. My training includes React JS through Internshala and Automotive Programming Innovation through YuvaIntern.",
+  "projects": [
+    {
+      "title": "React task manager",
+      "type": "Training project",
+      "description": "A React exercise for adding and deleting tasks using reusable components and state."
+    },
+    {
+      "title": "Multi-page React application",
+      "type": "Training project",
+      "description": "A responsive application exercise using React routing and reusable components."
+    },
+    {
+      "title": "AI API integration",
+      "type": "Training exercise",
+      "description": "An API integration assignment exploring AI responses, error handling and fallback states."
+    },
+    {
+      "title": "Arduino fire fighting robot",
+      "type": "Academic team project",
+      "description": "A team prototype using Arduino UNO, flame sensors, a servo, motor driver and water pump."
+    }
+  ],
+  "skills": [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "REST APIs",
+    "Git / GitHub",
+    "Arduino",
+    "AI integration"
+  ],
+  "credentials": [
+    "Getting Started with Data Visualization in R — Johns Hopkins University via Coursera",
+    "Partnering with AI in the Workplace — Datacom / Forage job simulation",
+    "TCS iON Career Edge — Young Professional",
+    "IIT Madras Shaastra E-Contest — Merit certificate"
+  ]
+}
